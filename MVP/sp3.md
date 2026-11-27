@@ -72,6 +72,10 @@
 - <img width="1600" height="760" alt="PHOTO-2026-11-26-15-30-45" src="https://github.com/user-attachments/assets/e8c5f8c4-7dd5-44b0-bd66-969a30d74530" />
 - <img width="1600" height="737" alt="PHOTO-2026-11-26-15-34-39" src="https://github.com/user-attachments/assets/3cf9b9a3-83c4-4df8-b4ad-5e9910fa3b76" />
 - <img width="1600" height="806" alt="PHOTO-2026-11-26-15-35-53" src="https://github.com/user-attachments/assets/7a165803-f839-45bd-b737-69253e9ca2ff" />
+- <img width="1600" height="757" alt="PHOTO-2026-11-26-15-33-28" src="https://github.com/user-attachments/assets/c44a60c9-5f60-472e-8e38-2bcfc795eef2" />
+- <img width="1600" height="794" alt="PHOTO-2026-11-26-15-33-50" src="https://github.com/user-attachments/assets/26e78ee8-5cc5-4b30-9276-0ded284b9db4" />
+- ![Uploading PHOTO-2026-11-26-15-31-24.jpg…]()
+
 
 
 
