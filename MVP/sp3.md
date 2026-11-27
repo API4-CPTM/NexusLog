@@ -1,16 +1,15 @@
-# 📌 MVP - [Nome do Projeto]
-
+# 📌 MVP - [NexusLog]
 ## 🎯 Objetivo do MVP
-> Descrever de forma clara qual é o propósito do MVP:  
-- Qual problema resolve?  
-- Qual hipótese será validada?  
-- Qual valor será entregue ao usuário final?  
+>  Desenvolver uma solução de Business Intelligence para o controle e acompanhamentodos estoques de materiais da CPTM,proporcionando uma visão sobre indicadores logisticos e financeiros.  
+- Visando solucionar a dificuldade de acompanhar de maneira integrada a evolução dos estoques, identificar materiais críticos e prever possíveis faltas, ou problemas de armazenamento.  
+- Com a utilização do dashboard otimizar a visualização de indicadores logísticos permitindo melhorias na gestão do estoque e tornar o processo de análise mais prático e eficiente.
+- Temos como objetivo entregar uma ferramenta visual e analítica facilitando o acompanhamento dos materiais, oferecer informações relevantes para planejamentos futuros e contribuir para decisões mais estratégicas na gestão de estoque
 
 ---
 
 ## 📝 Descrição da Solução
-> Breve explicação do que será desenvolvido e entregue nesta etapa.  
-- Funcionalidades principais incluídas  
+> Resultado do dashboard desenvolvido naa sprints anteriores, priorizando as funcionalidades solicitadas pelo cliente.  
+- Implementação e aprimoramento de filtros dinâmicos por periodo  
 - Limitações conhecidas  
 - Escopo reduzido (somente o essencial para validar a ideia)  
 
