@@ -51,16 +51,16 @@
 ---
 
 ## 📈 Métricas de Validação
-- Número de usuários que testaram o MVP  
-- Feedback qualitativo (positivo/negativo)  
-- Indicadores de negócio (exemplo: % de adesão, redução de custo, etc.)  
+- Usuários participantes do grupo acessaram e avaliaram as novas funcionalidades do Dashboard.
+- Avaliação dos usuários sobre a clareza dos indicadores, facilidade de navegação e utilidade das informações apresentadas.
+- O tempo de carregamento e a facilidade de acesso às informações foram conferidos.
 
 ---
-
 ## 🚀 Próximos Passos
-- Melhorias planejadas após feedback  
-- Ajustes de usabilidade  
-- Expansão de funcionalidades para próximo incremento  
+- Implementação de análises preditivas para estimativa de consumo de materiais.
+- Desenvolvimento de alertas automatizados para identificação de materiais críticos.
+- Ampliação dos indicadores de eficiência logística.
+- Atualização periódica dos dados e indicadores do dashboard
 
 ---
 
