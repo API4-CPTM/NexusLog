@@ -29,24 +29,24 @@
 ## 🔑 User Stories (Backlog do MVP)
 | ID  | User Story                                                                 | Prioridade | Estimativa |
 |-----|-----------------------------------------------------------------------------|------------|------------|
-| US5 | Como tomador de decisões, quero visualizar o Valor Total em Estoque, Estoque Médio e Evolução Financeira      | Média       | 5 pontos   |
-| US6 | Como tomador de decisões, quero acompanhar os indicadores de Giro de Estoque e Cobertura (Dias), para que eu identifique gargalos e tempo de permanência dos materiais     | Alta      | 3 pontos   |
-| US7 | Como tomador de decisões, quero a Classificação da Curva ABC automática dos materiais, para que eu saiba quais itens possuem maior impacto financeiro e relevância        | Alta      | 3 pontos   |
-| US8 | Como tomador de decisões, quero ter uma interface no Dashboard responsiva, intuitiva e com navegação amigável, para que eu navegue entre visualizações com poucos cliques       | Alta      | 3 pontos   || ID  | User Story                                                                
----
-
-## 📅 Sprint(s) Relacionadas
-| Sprint | Entregas Principais                          | Status   |
-|--------|----------------------------------------------|----------|
-| 01     | [Funcionalidade X, Y]                        | Concluído|
-| 02     | [Funcionalidade Z]                           | Em andamento |
+| US9 | Como tomador de decisões, quero calcular o comportamento sazonal do consumo de materiais, para que eu identifique padrões de demanda ao longo do ano| Alta      | 6 pontos   |
+| US10 | Como tomador de decisões, quero ter uma interface no dashboard responsiva, intuitiva e com navegação amigável, para que eu navegue entre visualizações com poucos cliques    | Média      | 4 pontos   |
+| US11 | Como tomador de decisões, quero aplicar filtros dinâmicos por tipo de material, almoxarifado, período, e centro de custo, para que eu analise cenários específicos| Média      | 3 pontos   |
+| US12 | Como tomador de decisões, quero um manual do usuário e documentação da arquitetura da solução, para que eu possa operar e evoluir o painel de forma autônoma     | Baixa      | 4 pontos   |
+| US13 | Como tomador de decisões, quero uma apresentação executiva e video demonstrativo, para o Pitch Day     | Baixa   | 3 pontos   |
 
 ---
 
 ## 📊 Critérios de Aceitação
-- O MVP deve permitir que o usuário [ação principal]  
-- O sistema deve registrar [evento importante]  
-- Métricas coletadas: [exemplo: tempo de resposta, taxa de uso]  
+
+- O dashboard deve permitir a utilização de filtros por período, tipo de material, almoxarifado e centro de custo.
+- O sistema deve apresentar informações que permitam acompanhar o comportamento do consumo dos materiais ao longo do tempo.
+- A solução deve permitir identificar materiais com baixa rotatividade, estoque excessivo e possíveis riscos de ruptura.
+- Os indicadores devem apresentar resultados coerentes com a base de dados tratada.
+- As visualizações devem permitir uma interpretação clara das informações.
+- A interface deve possuir navegação intuitiva e adequada à utilização em diferentes dispositivos.
+- A estrutura dos dados e os indicadores devem estar documentados para facilitar futuras atualizações.
+- O projeto deve possuir controle de versões dos artefatos desenvolvidos  
 
 ---
 
