@@ -65,6 +65,16 @@
 ---
 
 ## 📂 Anexos / Evidências
-- Prints de tela  
-- Fluxos ou protótipos  
+- link colab:https://colab.research.google.com/drive/1WJj2zJv11EZ66nKrf-ik0ZK5xhIEdkhv#scrollTo=ASkWTj4L5FyI   
+-  <img width="1600" height="815" alt="PHOTO-2026-11-26-15-35-15" src="https://github.com/user-attachments/assets/2d6f7920-cc8a-43eb-a433-9d2f8b014048" />
+- <img width="1600" height="757" alt="PHOTO-2026-11-26-15-32-00" src="https://github.com/user-attachments/assets/d35dfd74-7c54-4cfa-ae37-f4f32986bb7d" />
+- <img width="1600" height="802" alt="PHOTO-2026-11-26-15-34-17" src="https://github.com/user-attachments/assets/37b2c70b-4392-4c64-9eae-b1689094f9f5" />
+- <img width="1600" height="760" alt="PHOTO-2026-11-26-15-30-45" src="https://github.com/user-attachments/assets/e8c5f8c4-7dd5-44b0-bd66-969a30d74530" />
+- <img width="1600" height="737" alt="PHOTO-2026-11-26-15-34-39" src="https://github.com/user-attachments/assets/3cf9b9a3-83c4-4df8-b4ad-5e9910fa3b76" />
+- <img width="1600" height="806" alt="PHOTO-2026-11-26-15-35-53" src="https://github.com/user-attachments/assets/7a165803-f839-45bd-b737-69253e9ca2ff" />
+
+
+
+
+ 
 - Vídeo (MVP)  
