@@ -14,6 +14,8 @@
 - Aprimoramento da interface do dashboard, navegação intuitiva e responsiva, além dos filtros dinâmicos por materiais, periodos e custos
 - Algumas limitações encontradas partem da dependencia e qualidade dos dados extraídos do ERP ALVO
 - Identificação de padrões sazonais depende da disponibilidsde de histórico de consumo
+
+  
   > O foco dessa etapa é concluir as funcionalidades previstas no backlog, priorizando a análise sazonal, a usabilidade, os filtros dinâmicos e a documentação necessária para utilização e evolução da ferramenta.
 
 ---
