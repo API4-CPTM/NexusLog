@@ -9,9 +9,12 @@
 
 ## 📝 Descrição da Solução
 > Resultado do dashboard desenvolvido naa sprints anteriores, priorizando as funcionalidades solicitadas pelo cliente.  
-- Implementação e aprimoramento de filtros dinâmicos por periodo  
-- Limitações conhecidas  
-- Escopo reduzido (somente o essencial para validar a ideia)  
+- Elaboração do dicionário de dados,identificando campos, origens e códigos utilizados no projeto
+- Calculo de comportamento sazonal do consumo de materiais, permitindo identificar padrões de demanda ao longo do ano.
+- Aprimoramento da interface do dashboard, navegação intuitiva e responsiva, além dos filtros dinâmicos por materiais, periodos e custos
+- Algumas limitações encontradas partem da dependencia e qualidade dos dados extraídos do ERP ALVO
+- Identificação de padrões sazonais depende da disponibilidsde de histórico de consumo
+  > O foco dessa etapa é concluir as funcionalidades previstas no backlog, priorizando a análise sazonal, a usabilidade, os filtros dinâmicos e a documentação necessária para utilização e evolução da ferramenta.
 
 ---
 
