@@ -77,9 +77,10 @@
 - <img width="1600" height="802" alt="PHOTO-2026-11-26-15-31-24" src="https://github.com/user-attachments/assets/ce22b0e2-946b-4170-8fe1-9e32421663ad" />
 
 
+> https://app.powerbi.com/groups/me/reports/a17240c9-139f-44cb-bf43-46d89d0dcc0b/76582c721af38363219d?experience=power-bi
 
-
+- https://drive.google.com/file/d/1vHnGzIOwOHLpdS47tpWcmf97yqgFUhx1/view?usp=drivesdk
 
 
  
-- Vídeo (MVP)  
+    
