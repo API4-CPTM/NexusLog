@@ -62,4 +62,4 @@ Este projeto tem como objetivo desenvolver um painel no BI que possibilite o aco
 | 01 | 30/09/2026| concluido | [MVP](MVP/sp1.md)    | 
 | 02 | 28/10/2026| concluido |  [MVP](MVP/sp2.md) |
 | 03 | 25/11/2026 | em andamento |[MVP](MVP/sp3.md)| 
-| Feira de Soluções | 03/12/2026 | não iniciado |  | 
+| Feira de Soluções | 07/12/2026 | Em andamento |  | 
